@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This viewport tag is essential for responsive design later - don't skip it -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyadharshini | Portfolio</title>
+
+  <!-- Linking our stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SECTION 1: HERO -->
+  <!-- header is the right semantic tag for the top intro section -->
+  <header class="hero">
+    <!-- Photo placeholder - drop your image in assets/ and update the src below -->
+    <img src="assets/profile.jpg" alt="Divyadharshini" class="hero-photo">
+
+    <div class="hero-text">
+      <h1 class="hero-name">Divyadharshini</h1>
+      <p class="hero-tagline">ML Lead @ ShiftSafe AI (IEEE CS Bangalore) &middot; CSE Student, PES University</p>
+
+      <!-- Links row: LinkedIn + GitHub -->
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/divyadharshini-manika-balaji-287a3134b" target="_blank">LinkedIn</a>
+        <a href="https://github.com/divyadharshini-1306" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 2: ABOUT -->
+  <section class="about">
+    <h2>About</h2>
+    <p>
+      ML/AI student at PES University with a concept-first approach to learning —
+      I prefer to deeply understand the theory before touching implementation.
+      Currently leading the ML workstream on ShiftSafe AI, an occupational air
+      quality exposure prediction system, under the IEEE CS Bangalore Chapter's
+      Internship and Mentorship Program 2026.
+    </p>
+
+    <!-- Skill tags -->
+    <div class="skill-tags">
+      <span>Python</span>
+      <span>Scikit-learn</span>
+      <span>PyTorch</span>
+      <span>MongoDB</span>
+      <span>React</span>
+      <span>JavaScript</span>
+    </div>
+  </section>
+
+  <!-- SECTION 3: EXPERIENCE -->
+  <section class="experience">
+    <h2>Experience</h2>
+
+    <div class="experience-row">
+      <span class="experience-year">2026</span>
+      <span class="experience-desc">
+        ML Lead — ShiftSafe AI, IEEE CS Bangalore Chapter (IMP 2026, Project ID 105).
+        Leading the ML workstream on a 4-person student team building an occupational
+        air quality exposure prediction system — model training, evaluation, ensemble
+        optimization, and transfer learning across 6 notebooks.
+      </span>
+    </div>
+
+    <!-- Add more experience-row entries here as you take on more roles -->
+  </section>
+
+  <!-- SECTION 4: PROJECTS -->
+  <section class="projects">
+    <h2>Projects</h2>
+
+    <!-- Project 1: first priority -->
+    <a href="https://github.com/divyadharshini-1306/ShiftSafeAI" target="_blank" class="project-row">
+      <span class="project-num">01</span>
+      <span class="project-info">
+        <span class="project-title">ShiftSafe AI</span>
+        <span class="project-desc">Occupational air quality exposure prediction system — hourly AQI forecasting and shift-scheduling recommendations for outdoor workers.</span>
+      </span>
+    </a>
+
+    <!-- Project 2 -->
+    <a href="https://github.com/divyadharshini-1306/neural_network-from-scratch-and-pytorch" target="_blank" class="project-row">
+      <span class="project-num">02</span>
+      <span class="project-info">
+        <span class="project-title">Neural Network from Scratch — NumPy vs PyTorch</span>
+        <span class="project-desc">Manual backprop implementation in NumPy, reproduced in PyTorch, benchmarked on XOR and moons datasets.</span>
+      </span>
+    </a>
+
+    <!-- Project 3 -->
+    <a href="https://github.com/divyadharshini-1306/Online-Advertising-Performance-Analysis-Prediction" target="_blank" class="project-row">
+      <span class="project-num">03</span>
+      <span class="project-info">
+        <span class="project-title">Online Advertising Performance Analysis & Prediction</span>
+        <span class="project-desc">Analysis and predictive modeling of online advertising performance data.</span>
+      </span>
+    </a>
+
+    <!-- Project 4 -->
+    <a href="https://github.com/divyadharshini-1306/Multi-Room-Secure-Chat-System-with-File-Transfer" target="_blank" class="project-row">
+      <span class="project-num">04</span>
+      <span class="project-info">
+        <span class="project-title">Multi-Room Secure Chat System with File Transfer</span>
+        <span class="project-desc">A secure, multi-room chat application supporting encrypted messaging and file transfer.</span>
+      </span>
+    </a>
+  </section>
+
+  <!-- SECTION 5: FOOTER -->
+  <footer class="footer">
+    <a href="mailto:divyadharshini.mb.13@gmail.com">Email me</a>
+    <!-- Static for now - we'll wire this to MongoDB on Day 3 -->
+    <span class="view-count">1,204 views</span>
+  </footer>
+
+</body>
+</html>
