@@ -1,0 +1,265 @@
+/* ============================================
+   CSS VARIABLES (custom properties)
+   Defining colors/fonts once here means we can
+   reuse them everywhere instead of repeating
+   hex codes across the file
+   ============================================ */
+:root {
+  --color-bg: #EDEAE1;        /* cream background */
+  --color-text: #1F1E1B;      /* near-black text */
+  --color-text-muted: #1F1E1B99;  /* muted/secondary text - the 99 adds transparency */
+  --color-border: #1F1E1B33;  /* hairline dividers - the 33 makes it a faint line */
+
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'Work Sans', sans-serif;
+}
+
+/* ============================================
+   RESET
+   Browsers add their own default margins/padding
+   to elements - this removes that so we start
+   from a clean, predictable base
+   ============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding/border no longer add to an element's total width */
+}
+
+/* ============================================
+   BASE BODY STYLES
+   ============================================ */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 680px;   /* keeps the page from stretching too wide on large screens */
+  margin: 0 auto;      /* centers that 680px block horizontally */
+  padding: 2rem 1.5rem;
+}
+
+/* ============================================
+   HEADINGS (about, experience, projects use these)
+   ============================================ */
+h1, h2 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+  display: flex;           /* puts photo and text side by side */
+  align-items: center;     /* vertically centers them relative to each other */
+  gap: 18px;                /* space between photo and text block */
+
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border); /* the hairline divider look */
+}
+
+/* The photo itself */
+.hero-photo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;      /* makes it circular */
+  object-fit: cover;       /* prevents the image from stretching/distorting */
+  flex-shrink: 0;          /* keeps the photo from shrinking if text is long */
+}
+
+/* Wraps the name, tagline, and links so they stack as one column
+   next to the photo */
+.hero-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-name {
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.hero-tagline {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+/* Row containing LinkedIn + GitHub links */
+.hero-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.hero-links a {
+  font-size: 12px;
+  color: var(--color-text);       /* overrides default blue link color */
+  text-decoration: none;          /* removes underline */
+  border: 1px solid var(--color-border);
+  border-radius: 20px;            /* pill shape */
+  padding: 4px 12px;
+}
+
+/* Subtle hover effect - a nice touch, and good practice to add */
+.hero-links a:hover {
+  background-color: var(--color-border);
+}
+/* ============================================
+   ABOUT SECTION
+   ============================================ */
+.about {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about p {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;   /* space between bio paragraph and tags below it */
+}
+
+/* Row of skill tags */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;    /* lets tags drop to a new line instead of overflowing */
+  gap: 6px;
+}
+
+.skill-tags span {
+  font-size: 11px;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;   /* pill shape, same idea as the hero links */
+  padding: 3px 10px;
+}
+/* ============================================
+   EXPERIENCE SECTION
+   ============================================ */
+.experience {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Each row is its own 2-column grid: year | description */
+.experience-row {
+  display: grid;
+  grid-template-columns: 70px 1fr;  /* fixed 70px for year, rest of space for text */
+  padding: 12px 0;
+  border-top: 1px solid var(--color-border);  /* divider above each row */
+  font-size: 13px;
+}
+
+.experience-year {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.experience-desc {
+  color: var(--color-text);
+}
+/* ============================================
+   PROJECTS SECTION
+   ============================================ */
+.projects {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Each project row: number | title+desc | arrow */
+.project-row {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;  /* auto = shrinks to fit the arrow's natural size */
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 0;
+  border-top: 1px solid var(--color-border);
+
+  text-decoration: none;   /* removes the underline since this is an <a> tag */
+  color: var(--color-text); /* removes default link blue */
+}
+
+.project-num {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Wraps title + description so they stack vertically inside the middle column */
+.project-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.project-title {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.project-desc {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Subtle hover feedback so it's clear the whole row is clickable */
+.project-row:hover {
+  background-color: var(--color-border);
+}
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  display: flex;
+  justify-content: space-between;  /* pushes email to the left, views to the right */
+  align-items: center;
+  font-size: 13px;
+}
+
+.footer a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.view-count {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+/* ============================================
+   RESPONSIVE - applies only when screen width
+   is 600px or less (phones, narrow windows)
+   ============================================ */
+@media (max-width: 600px) {
+
+  body {
+    padding: 1.5rem 1rem;   /* less side padding on small screens */
+  }
+
+  .hero {
+    flex-direction: column;   /* stack photo above text instead of side-by-side */
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .hero-name {
+    font-size: 24px;   /* slightly smaller on mobile */
+  }
+
+  .project-row {
+    grid-template-columns: 24px 1fr auto;  /* slightly tighter number column */
+  }
+
+}
