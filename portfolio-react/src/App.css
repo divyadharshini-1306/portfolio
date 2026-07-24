@@ -8,7 +8,7 @@
   --color-border: #1F1E1B33;
 
   --font-heading: 'Fraunces', serif;
-  --font-body: 'Work Sans', sans-serif;
+  --font-body: --font-body: 'Space Grotesk', sans-serif;;
 }
 
 * {
@@ -19,6 +19,8 @@
 
 body {
   background-color: var(--color-bg);
+  background-image: radial-gradient(circle, #1F1E1B14 1px, transparent 1px);
+  background-size: 24px 24px;   /* spacing between dots */
   color: var(--color-text);
   font-family: var(--font-body);
   font-weight: 400;
