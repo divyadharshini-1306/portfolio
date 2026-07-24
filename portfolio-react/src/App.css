@@ -54,8 +54,8 @@ h2 {
 }
 
 .hero-photo {
-  width: 90px;
-  height: 90px;
+  width: 200px;
+  height: 200px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -281,7 +281,7 @@ h2 {
 /* Each screen-part fills at least the full viewport height,
    and centers its content vertically within that space */
 .screen-part {
-  min-height: 100vh;
+  min-height: 50vh;
   display: flex;
   flex-direction: column;
   justify-content: center;

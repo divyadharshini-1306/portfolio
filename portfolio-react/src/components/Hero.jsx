@@ -1,4 +1,4 @@
-import heroPhoto from "../assets/hero.png"; // adjust filename/extension if different
+import heroPhoto from "../assets/profile.jpeg"; // adjust filename/extension if different
 
 function Hero() {
   return (
@@ -14,7 +14,7 @@ function Hero() {
        <div className="hero-links">
   <a href="https://www.linkedin.com/in/divyadharshini-manika-balaji-287a3134b" target="_blank" rel="noreferrer">LinkedIn</a>
   <a href="https://github.com/divyadharshini-1306" target="_blank" rel="noreferrer">GitHub</a>
-  <a href="/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+  <a href="Divyadharshini_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
         </div>
       </div>
     </header>
