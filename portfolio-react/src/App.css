@@ -152,25 +152,39 @@ h2 {
 }
 
 .project-row {
+  position: relative;   /* lets the ghost number position itself against this row */
   display: grid;
-  grid-template-columns: 32px 1fr auto;
+  grid-template-columns: 1fr auto;   /* number column removed - it now floats behind */
   align-items: center;
   gap: 10px;
-  padding: 12px 0;
+  padding: 16px 0;
   border-top: 1px solid var(--color-border);
   text-decoration: none;
   color: var(--color-text);
+  overflow: hidden;   /* keeps the big number from spilling outside the row */
 }
 
 .project-num {
-  font-size: 12px;
-  color: var(--color-text-muted);
+  position: absolute;
+  left: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--color-text);
+  opacity: 0.06;   /* this is what makes it "ghost" - faint, behind the text */
+  z-index: 0;
+  pointer-events: none;   /* so it never blocks clicking the row */
 }
 
 .project-info {
+  position: relative;
+  z-index: 1;   /* sits above the ghost number */
   display: flex;
   flex-direction: column;
   gap: 2px;
+  padding-left: 8px;
 }
 
 .project-title {
@@ -228,4 +242,26 @@ h2 {
   .project-row {
     grid-template-columns: 24px 1fr auto;
   }
+}
+/* TECH */
+.tech {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tech-icons {
+  margin: 10px 0 16px;
+  max-width: 100%;
+}
+
+.tech-row {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 6px;
+}
+
+.tech-category {
+  color: var(--color-text);
+  font-weight: 500;
 }
