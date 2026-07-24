@@ -4,18 +4,22 @@ import Tech from "./components/Tech";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Footer from "./components/Footer";
+import ParticleBackground from "./components/ParticleBackground";
 import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <Hero />
-      <About />
-      <Tech />
-      <Experience />
-      <Projects />
-      <Footer />
-    </div>
+    <>
+      <ParticleBackground />
+      <div className="App">
+        <Hero />
+        <About />
+        <Tech />
+        <Experience />
+        <Projects />
+        <Footer />
+      </div>
+    </>
   );
 }
 
