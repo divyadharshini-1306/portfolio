@@ -28,7 +28,7 @@ body {
 }
 
 .App {
-  max-width: 680px;
+  max-width: 850px;
   margin: 0 auto;
   padding: 2rem 1.5rem;
 }
@@ -39,8 +39,8 @@ h1, h2 {
 }
 
 h2 {
-  font-size: 18px;
-  margin-bottom: 10px;
+  font-size: 32px;
+  margin-bottom: 16px;
 }
 
 /* HERO */
@@ -54,8 +54,8 @@ h2 {
 }
 
 .hero-photo {
-  width: 64px;
-  height: 64px;
+  width: 90px;
+  height: 90px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -67,14 +67,14 @@ h2 {
 }
 
 .hero-name {
-  font-size: 30px;
-  line-height: 1.1;
+  font-size: 56px;
+  line-height: 1.05;
 }
 
 .hero-tagline {
-  font-size: 13px;
+  font-size: 18px;
   color: var(--color-text-muted);
-  margin-top: 4px;
+  margin-top: 10px;
 }
 
 .hero-links {
@@ -84,12 +84,12 @@ h2 {
 }
 
 .hero-links a {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--color-text);
   text-decoration: none;
   border: 1px solid var(--color-border);
   border-radius: 20px;
-  padding: 4px 12px;
+  padding: 6px 16px;
 }
 
 .hero-links a:hover {
@@ -109,17 +109,18 @@ h2 {
   margin-bottom: 10px;
 }
 
-.skill-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+.about p {
+  font-size: 16px;   /* was 13px */
+  color: var(--color-text-muted);
+  margin-bottom: 14px;   /* was 10px */
+  max-width: 640px;   /* keeps long paragraphs from stretching too wide to read comfortably */
 }
 
 .skill-tags span {
-  font-size: 11px;
+  font-size: 13px;   /* was 11px */
   border: 1px solid var(--color-border);
   border-radius: 20px;
-  padding: 3px 10px;
+  padding: 5px 14px;   /* was 3px 10px */
 }
 
 /* EXPERIENCE */
@@ -131,15 +132,15 @@ h2 {
 
 .experience-row {
   display: grid;
-  grid-template-columns: 70px 1fr;
-  padding: 12px 0;
+  grid-template-columns: 90px 1fr;
+  padding: 18px 0;
   border-top: 1px solid var(--color-border);
-  font-size: 13px;
+  font-size: 16px;
 }
 
 .experience-year {
   color: var(--color-text-muted);
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .experience-desc {
@@ -159,7 +160,7 @@ h2 {
   grid-template-columns: 1fr auto;   /* number column removed - it now floats behind */
   align-items: center;
   gap: 10px;
-  padding: 16px 0;
+  padding: 24px 0;
   border-top: 1px solid var(--color-border);
   text-decoration: none;
   color: var(--color-text);
@@ -172,7 +173,7 @@ h2 {
   top: 50%;
   transform: translateY(-50%);
   font-family: var(--font-heading);
-  font-size: 64px;
+  font-size: 96px;
   font-weight: 700;
   color: var(--color-text);
   opacity: 0.06;   /* this is what makes it "ghost" - faint, behind the text */
@@ -190,12 +191,12 @@ h2 {
 }
 
 .project-title {
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 500;
 }
 
 .project-desc {
-  font-size: 12px;
+  font-size: 15px;
   color: var(--color-text-muted);
 }
 
@@ -208,7 +209,7 @@ h2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 .footer a {
@@ -253,14 +254,16 @@ h2 {
 }
 
 .tech-icons {
-  margin: 10px 0 16px;
+  margin: 16px 0 22px;   /* was 10px 0 16px */
   max-width: 100%;
+  transform: scale(1.15);   /* NEW - slightly enlarges the skillicons.dev image */
+  transform-origin: left;
 }
 
 .tech-row {
-  font-size: 13px;
+  font-size: 15px;   /* was 13px */
   color: var(--color-text-muted);
-  margin-bottom: 6px;
+  margin-bottom: 8px;   /* was 6px */
 }
 
 .tech-category {
@@ -274,4 +277,13 @@ h2 {
   width: 100vw;
   height: 100vh;
   z-index: -1;   /* sits behind .App content */
+}
+/* Each screen-part fills at least the full viewport height,
+   and centers its content vertically within that space */
+.screen-part {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem /* NEW - adds breathing room between sections stacked in the same screen-part */
 }
