@@ -11,9 +11,10 @@ function Hero() {
           ML Lead @ ShiftSafe AI (IEEE CS Bangalore) &middot; CSE Student, PES University
         </p>
 
-        <div className="hero-links">
-          <a href="https://www.linkedin.com/in/divyadharshini-manika-balaji-287a3134b" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/divyadharshini-1306" target="_blank" rel="noreferrer">GitHub</a>
+       <div className="hero-links">
+  <a href="https://www.linkedin.com/in/divyadharshini-manika-balaji-287a3134b" target="_blank" rel="noreferrer">LinkedIn</a>
+  <a href="https://github.com/divyadharshini-1306" target="_blank" rel="noreferrer">GitHub</a>
+  <a href="/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
         </div>
       </div>
     </header>
