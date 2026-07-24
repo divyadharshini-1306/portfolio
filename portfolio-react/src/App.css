@@ -2,13 +2,13 @@
    CSS VARIABLES
    ============================================ */
 :root {
-  --color-bg: #EDEAE1;
-  --color-text: #1F1E1B;
-  --color-text-muted: #1F1E1B99;
+  --color-bg: #E5E2E6;              /* was #EDEAE1 - now lavender-grey */
+  --color-text: #171614;             /* darker than before for a stronger, less "flashy" bold look */
+  --color-text-muted: #1F1E1BC7;     /* was #1F1E1B99 - opacity boosted from 60% to 78% */
   --color-border: #1F1E1B33;
 
   --font-heading: 'Fraunces', serif;
-  --font-body: --font-body: 'Space Grotesk', sans-serif;;
+  --font-body: 'Space Grotesk', sans-serif;
 }
 
 * {
@@ -23,7 +23,7 @@ body {
   background-size: 24px 24px;   /* spacing between dots */
   color: var(--color-text);
   font-family: var(--font-body);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.5;
 }
 
