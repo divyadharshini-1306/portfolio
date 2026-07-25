@@ -2,7 +2,7 @@
 
 A one-page personal portfolio built with React, showcasing projects, tech stack, and experience featuring a custom interactive particle background, a dot-grid texture layer, and a minimal editorial design system.
 
-**Live site:** : deployment pending
+**Live site:** : https://portfolio-hnb0.onrender.com/
 <br/>
 **Repository:** https://github.com/divyadharshini-1306/portfolio
 
