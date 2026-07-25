@@ -6,7 +6,7 @@ function Hero() {
       <img src={heroPhoto} alt="Divyadharshini" className="hero-photo" />
 
       <div className="hero-text">
-        <h1 className="hero-name">Divyadharshini</h1>
+        <h1 className="hero-name">M.B.Divyadharshini</h1>
         <p className="hero-tagline">
           ML Lead @ ShiftSafe AI (IEEE CS Bangalore) &middot; CSE Student, PES University
         </p>
