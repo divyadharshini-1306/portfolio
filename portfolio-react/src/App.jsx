@@ -14,7 +14,7 @@ function App() {
       <ParticleBackground />
       <div className="App">
 
-        <div className="screen-part">
+        <div className="screen-part screen-part--centered">
           <Hero />
         </div>
 
