@@ -115,6 +115,9 @@ h2 {
   margin-bottom: 14px;   /* was 10px */
   max-width: 640px;   /* keeps long paragraphs from stretching too wide to read comfortably */
 }
+.about p:last-child {
+  margin-bottom: 0;   /* NEW - avoids extra space after the final paragraph */
+}
 
 .skill-tags span {
   font-size: 13px;   /* was 11px */
@@ -281,10 +284,20 @@ h2 {
 /* Each screen-part fills at least the full viewport height,
    and centers its content vertically within that space */
 .screen-part {
-  min-height: 50vh;
+  min-height: 80vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 1rem /* NEW - adds breathing room between sections stacked in the same screen-part */
-  /*padding: 2rem 0;*/
+  /*padding: 2rem 0*/
+}
+.learnings {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.learnings > p {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
 }

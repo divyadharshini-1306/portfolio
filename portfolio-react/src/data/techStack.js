@@ -1,4 +1,3 @@
-// Each category is a row - Tech.jsx will loop through this
 const techStack = [
   {
     id: 1,
@@ -17,6 +16,11 @@ const techStack = [
   },
   {
     id: 4,
+    category: "Systems",
+    items: ["Networking", "Operating Systems"]
+  },
+  {
+    id: 5,
     category: "Tools",
     items: ["Google Colab", "Git", "Render", "Vercel"]
   }
