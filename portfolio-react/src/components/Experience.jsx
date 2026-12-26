@@ -1,21 +1,22 @@
 import experience from "../data/experience";
+import Section from "./Section";
 
-function Experience() {
+export default function Experience() {
   return (
-    <section className="experience">
-      <h2>Experience</h2>
-
-      {/* .map() loops over our data array and returns one JSX block per item.
-          The "key" prop is required by React to track each item efficiently -
-          always use a unique id, never the array index if avoidable. */}
-      {experience.map((item) => (
-        <div className="experience-row" key={item.id}>
-          <span className="experience-year">{item.year}</span>
-          <span className="experience-desc">{item.description}</span>
-        </div>
-      ))}
-    </section>
+    <Section id="experience" title="Experience & involvement">
+      <ol className="timeline">
+        {experience.map((e) => (
+          <li key={e.org}>
+            <span className="muted">{e.date}</span>
+            <article className="card">
+              <h3>{e.role}</h3>
+              <p className="org">{e.org}</p>
+              <p>{e.text}</p>
+              {e.details && <details><summary>Responsibilities</summary><ul>{e.details.map((d) => <li key={d}>{d}</li>)}</ul></details>}
+            </article>
+          </li>
+        ))}
+      </ol>
+    </Section>
   );
 }
-
-export default Experience;

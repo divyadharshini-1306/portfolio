@@ -1,29 +1,17 @@
-import techStack from "../data/techStack";
+import stack from "../data/techStack";
+import Section, { Tags } from "./Section";
 
-function Tech() {
-  // skillicons.dev builds an icon row from a comma-separated list in the URL -
-  // no downloading or hosting icons yourself
-  const iconList = "python,c,html,css,js,mongodb,mysql,pytorch,git,github,vscode";
-
+export default function Tech() {
   return (
-    <section className="tech">
-      <h2>Tech</h2>
-
-      <img
-        src={`https://skillicons.dev/icons?i=${iconList}`}
-        alt="Tech stack icons"
-        className="tech-icons"
-      />
-
-      {techStack.map((row) => (
-        <p className="tech-row" key={row.id}>
-          <span className="tech-category">{row.category}</span>
-          {" — "}
-          {row.items.join(" · ")}
-        </p>
-      ))}
-    </section>
+    <Section id="tech" title="The tools behind the work.">
+      <div className="grid">
+        {stack.map(([title, items], i) => (
+          <article className="card" key={title}>
+            <div className="card-head"><h3>{title}</h3><span aria-hidden="true">0{i + 1}</span></div>
+            <Tags items={items.split(", ")} />
+          </article>
+        ))}
+      </div>
+    </Section>
   );
 }
-
-export default Tech;

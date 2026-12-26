@@ -1,29 +1,17 @@
-function About() {
+import Section from "./Section";
+const facts = { Education: "B.Tech Computer Science and Engineering", Institution: "PES University", Duration: "2024–2028", "Current year": "Third year" };
+
+export default function About() {
   return (
-    <section className="about">
-      <h2>About</h2>
-      <p>
-        I'm a third-year Computer Science and Engineering student at PES University
-        with a strong interest in building solid fundamentals before applying them
-        to real-world problems. I enjoy understanding concepts in depth and learning
-        step by step, which helps me develop a strong theoretical foundation alongside
-        practical skills.
-      </p>
-      <p>
-        I'm currently exploring Artificial Intelligence, Machine Learning, Generative AI,
-        and AI Agents, and I'm fascinated by how intelligent systems are designed and
-        deployed. My goal is to become an AI/ML Engineer, and I'm continuously building
-        my knowledge in Data Science, Cloud Computing, and modern AI technologies.
-      </p>
-      <p>
-        Along the way, I'm also strengthening my problem-solving abilities by improving
-        my Data Structures and Algorithms (DSA) skills and developing a deeper logical
-        understanding through consistent practice. I enjoy building projects,
-        experimenting with new technologies, and constantly challenging myself to learn
-        and grow.
-      </p>
-    </section>
+    <Section id="about" title="A little about me.">
+      <div className="about">
+        <div>
+          <p>I'm a third-year Computer Science and Engineering student at PES University, curious about technology and constantly exploring new areas.</p>
+          <p>I enjoy understanding concepts, experimenting with ideas and building projects. My current interests include Data Science, Data Analytics, Machine Learning, Business Intelligence and Cloud Technologies.</p>
+          <p>Alongside technical development, I'm also exploring enterprise systems, particularly ERP and Supply Chain Management, to understand how technology supports business operations and decision-making.</p>
+        </div>
+        <dl className="card">{Object.entries(facts).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      </div>
+    </Section>
   );
 }
-
-export default About;

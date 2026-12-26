@@ -1,29 +1,8 @@
-const techStack = [
-  {
-    id: 1,
-    category: "Languages",
-    items: ["Python", "C", "HTML", "CSS", "JavaScript"]
-  },
-  {
-    id: 2,
-    category: "Databases",
-    items: ["MongoDB", "SQL"]
-  },
-  {
-    id: 3,
-    category: "ML & Data",
-    items: ["Scikit-learn", "NumPy", "Pandas", "PyTorch", "Ensemble Methods", "Transfer Learning"]
-  },
-  {
-    id: 4,
-    category: "Systems",
-    items: ["Networking", "Operating Systems"]
-  },
-  {
-    id: 5,
-    category: "Tools",
-    items: ["Google Colab", "Git", "Render", "Vercel"]
-  }
+export default [
+  ["Programming Languages", "Python, SQL, JavaScript"],
+  ["Data Science & Analytics", "Pandas, NumPy, SciPy, Scikit-learn, Power BI, Matplotlib, DAX"],
+  ["Machine Learning & Deep Learning", "PyTorch, TensorFlow, XGBoost, Ensemble Learning, Transfer Learning, OpenCV"],
+  ["NLP, LLMs & Information Retrieval", "Prompt Engineering, RAG, LangChain, Gemini API, Hugging Face, FAISS, ChromaDB, SentenceTransformers, PyTerrier, Lucene, BM25"],
+  ["Web, Databases & Cloud", "HTML, CSS, Flask, REST APIs, MySQL, MongoDB, SQLite, Render, Vercel, AWS"],
+  ["Development & Design Tools", "Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Figma"],
 ];
-
-export default techStack;
