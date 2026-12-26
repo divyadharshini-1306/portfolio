@@ -1,178 +1,99 @@
-# Divyadharshini | Portfolio
+# M.B. Divyadharshini | Portfolio
 
-A one-page personal portfolio built with React, showcasing projects, tech stack, and experience featuring a custom interactive particle background, a dot-grid texture layer, and a minimal editorial design system.
+A responsive single-page portfolio covering my background, experience, projects, skills and certifications.
 
-**Live site:** : https://portfolio-hnb0.onrender.com/
-<br/>
-**Repository:** https://github.com/divyadharshini-1306/portfolio
+**Live site:** https://portfolio-hnb0.onrender.com/
 
----
+## Tech stack
 
-## Overview
-
-This is a single-page, scroll-based portfolio designed around a warm, minimal aesthetic a bold serif display font paired with a geometric sans body font, a soft lavender-grey background, and hairline dividers instead of boxed cards. The page is composed of independent React components, each pulling its content from simple JavaScript data files, so updating a project or experience entry never requires touching layout code.
-
-The standout technical feature is a **from-scratch interactive particle background**  no external animation library  built directly on the HTML5 Canvas API, with particles that drift, bounce off screen edges, connect to nearby particles with lines, and physically react to the user's mouse cursor.
-
----
-
-## Tech Stack
-
-### Core
-| Technology | Purpose |
+| Area | Used |
 |---|---|
-| **React 18** | Component-based UI |
-| **Vite** | Build tool and dev server |
-| **JavaScript (ES6+)** | Application logic |
-| **CSS3** (custom properties, Flexbox, Grid) | Styling no CSS framework, hand-written throughout |
+| UI | React 19 |
+| Build tool | Vite |
+| Language | JavaScript (ES6+) |
+| Styling | Plain CSS (custom properties, Flexbox, Grid) |
+| Background | HTML5 Canvas, no animation library |
+| Fonts | Fraunces (headings), Space Grotesk (body) |
+| Linting | ESLint |
+| Hosting | Render |
 
-### Fonts
-| Font | Used for |
-|---|---|
-| **Fraunces** (Google Fonts) | Headings, name, section titles bold serif display font |
-| **Space Grotesk** (Google Fonts) | Body text geometric sans-serif for a technical feel |
+## Features
 
-### Key Features & How They're Built
-| Feature | Implementation |
-|---|---|
-| Interactive particle background | Custom `<canvas>` + `requestAnimationFrame` loop — no third-party particle library |
-| Mouse-reactive particles | Real-time distance calculation between cursor and each particle, with a push-force effect |
-| Dot-grid texture | Pure CSS `radial-gradient` background pattern, no image assets |
-| Ghost-style project numbers | CSS `position: absolute` + low-opacity large typography layered behind project text |
-| Responsive layout | CSS media queries (breakpoint at 600px) |
-| Data-driven content | Projects, experience, and tech stack pulled from separate `.js` data files and rendered via `.map()` |
+- Sticky navigation that highlights the current section
+- Project cards with expandable highlights and links
+- Particle network background that reacts to the mouse
+- Layouts for desktop, tablet and mobile
+- Keyboard focus styles and reduced-motion support
 
-### Deployment
-| Tool | Purpose |
-|---|---|
-| **Render** | Static site hosting, auto-deploys from GitHub on push |
-| **Git / GitHub** | Version control and CI trigger for deployment |
+## Project structure
 
-### Design Reference Palette
-| Token | Value | Usage |
-|---|---|---|
-| `--color-bg` | `#E5E2E6` | Page background (lavender-grey) |
-| `--color-text` | `#171614` | Primary text |
-| `--color-text-muted` | `#1F1E1BC7` | Secondary/description text |
-| `--color-border` | `#1F1E1B33` | Hairline dividers |
-
----
-
-## Project Structure
+The app lives in `portfolio-react/`.
 
 ```
 portfolio-react/
 ├── public/
-│   └── resume.pdf              # Resume PDF, served at /resume.pdf
+│   └── Divyadharshini_Resume.pdf
 ├── src/
 │   ├── assets/
-│   │   └── hero.png            # Profile photo
+│   │   └── profile.jpeg
 │   ├── components/
-│   │   ├── Hero.jsx            # Name, photo, tagline, links
-│   │   ├── About.jsx           # Bio
-│   │   ├── Tech.jsx            # Tech stack icons + categorized skills
-│   │   ├── Experience.jsx      # Experience timeline
-│   │   ├── Projects.jsx        # Project list with GitHub links
-│   │   ├── Footer.jsx          # Email contact
-│   │   └── ParticleBackground.jsx  # Canvas-based animated background
+│   │   ├── Nav.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Tech.jsx
+│   │   ├── Certifications.jsx
+│   │   ├── Learnings.jsx        # "Currently Exploring"
+│   │   ├── Contact.jsx          # Contact and footer
+│   │   ├── Section.jsx          # Shared section, tag and link helpers
+│   │   └── ParticleBackground.jsx
 │   ├── data/
-│   │   ├── projects.js         # Project entries (title, description, GitHub URL)
-│   │   ├── experience.js       # Experience entries (year, description)
-│   │   └── techStack.js        # Skill categories and items
-│   ├── App.jsx                 # Root component - assembles all sections
-│   ├── App.css                 # All styling, CSS variables, responsive rules
+│   │   ├── projects.js
+│   │   ├── experience.js
+│   │   ├── techStack.js
+│   │   ├── certifications.js
+│   │   └── learnings.js
+│   ├── App.jsx                  # Assembles the page
+│   ├── App.css                  # All styles
 │   ├── index.css
-│   └── main.jsx                # React entry point
-├── index.html                  # HTML shell, Google Fonts links
+│   └── main.jsx                 # Entry point
+├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
----
+## Run locally
 
-## Sections
-
-1. **Hero** — Profile photo, name, tagline, and links to LinkedIn, GitHub, and Resume (PDF)
-2. **About** — Short bio
-3. **Tech** — Skill icons (via [skillicons.dev](https://skillicons.dev)) plus categorized lists: Languages, Databases, ML & Data, Tools
-4. **Experience** — Timeline-style entries with year + description
-5. **Projects** — Clickable rows (open the linked GitHub repo in a new tab), each with a large faint "ghost" number, title, and one-line description
-6. **Footer** — Email contact link
-
----
-
-## Featured Projects Linked
-
-- [ShiftSafe AI](https://github.com/divyadharshini-1306/ShiftSafeAI) — Occupational air quality exposure prediction system
-- [Neural Network from Scratch](https://github.com/divyadharshini-1306/neural_network-from-scratch-and-pytorch) — NumPy vs PyTorch backprop comparison
-- [Online Advertising Performance Analysis & Prediction](https://github.com/divyadharshini-1306/Online-Advertising-Performance-Analysis-Prediction)
-- [Multi-Room Secure Chat System with File Transfer](https://github.com/divyadharshini-1306/Multi-Room-Secure-Chat-System-with-File-Transfer)
-
----
-
-## Getting Started Locally
-
-### Prerequisites
-- Node.js and npm installed ([nodejs.org](https://nodejs.org))
-- Git installed
-
-### Setup
+Requires Node.js (20.19+ or 22.12+) and Git.
 
 ```bash
-# Clone the repository
 git clone https://github.com/divyadharshini-1306/portfolio.git
-cd portfolio
-
-# Install dependencies
+cd portfolio/portfolio-react
 npm install
-
-# Start the local dev server
 npm run dev
 ```
 
-The site will be running at `http://localhost:5173`.
+Open http://localhost:5173.
 
-### Adding your own photo/resume
-- Place a profile photo in `src/assets/` and reference it in `src/components/Hero.jsx`
-- Place a resume PDF in `public/resume.pdf` — it will automatically be served at the `/resume.pdf` path
+## Update content
 
-### Build for production
-```bash
-npm run build
-```
-Outputs a production-ready build to the `dist/` folder.
+Edit the files in `src/data/` to change projects, experience, skills, certifications or learning areas. The intro, About and contact text are in their components.
 
----
+## Deploy on Render
 
-## Deployment (Render)
+Create a Static Site with these settings:
 
-This project deploys as a **Static Site** on Render:
-
-1. Push the repository to GitHub
-2. On Render: **New +** → **Static Site**
-3. Connect the GitHub repository
-4. **Build Command:** `npm run build`
-5. **Publish Directory:** `dist`
-6. Deploy — Render auto-redeploys on every push to the main branch
-
----
-
-## Customization Notes
-
-- All colors and fonts are defined once as CSS custom properties in `App.css` under `:root` — update them there to re-theme the entire site
-- Projects, experience, and tech stack content live in `src/data/` as plain JavaScript arrays — no component code needs to change when adding/removing an entry
-- The particle background's density, speed, and interactivity are all tunable via variables near the top of `ParticleBackground.jsx` (`particleCount`, velocity ranges, `pushRadius`, connection `dist` thresholds)
-
----
+| Setting | Value |
+|---|---|
+| Root directory | `portfolio-react` |
+| Build command | `npm install && npm run build` |
+| Publish directory | `dist` |
 
 ## Author
 
-**Divyadharshini**
-
 [LinkedIn](https://www.linkedin.com/in/divyadharshini-manika-balaji-287a3134b) · [GitHub](https://github.com/divyadharshini-1306)
-
----
 
 ## License
 
-This project is open for personal reference. Feel free to fork the structure for your own portfolio, but please don't reuse the personal content directly.
+Open for personal reference. Feel free to reuse the structure, but not the personal content.
